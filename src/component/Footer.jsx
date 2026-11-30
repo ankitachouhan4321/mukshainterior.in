@@ -144,9 +144,9 @@ const Footer = () => {
           <div className="footer-column footer-contact">
             <h4>Company Info</h4>
 
-            <a href="mailto:mukshainterior@gmail.com">
+            <a href="mailto:mukshainteriors@gmail.com">
               <i className="fa-regular fa-envelope"></i>
-              <span> mukshainterior@gmail.com</span>
+              <span> mukshainteriors@gmail.com</span>
             </a>
 
             <a href="tel:+919220192901">
